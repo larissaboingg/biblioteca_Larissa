@@ -3,14 +3,35 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Biblioteca CRUD</title>
 <link rel="stylesheet" href="/assets/styles.css">
-</head><body>
-<header class="topbar"><div class="container">
-  <h1>Biblioteca CRUD</h1>
-  <nav>
-    <a href="/">Início</a>
-    <a href="/jogadores/">Jogadores</a>
-    <a href="/times/">Times</a>
-    <a href="/partidas/">Partidas</a>
-  </nav>
-</div></header>
-<main class="container">
+</head>
+<body>
+  <main>
+    <div class="menu">
+        
+      <a href="autores/create.php">
+        <button class="botaoInicio">
+          <h4>Autores</h4>
+        </button>
+      </a>
+
+      <a href="emprestimos/create.php">
+        <button class="botaoInicio">
+          <h4>Emprestimos</h4>
+        </button>
+      </a>
+
+      <a href="leitores/create.php">
+        <button class="botaoInicio">
+          <h4>Leitores</h4>
+        </button>
+      </a>
+
+      <a href="livros/create.php">
+        <button class="botaoInicio">
+          <h4>Livros</h4>
+        </button>
+      </a>
+
+    </div>
+  </main>
+</body>
